@@ -32,7 +32,9 @@ reviews:
     enabled: false
     drafts: false
     base_branches:
-      - main
+      - '^main$'
+    ignore_usernames:
+      - 'dependabot[bot]'
 
   path_filters:
     - '!LICENSE'
